@@ -1,16 +1,57 @@
-.card{
-    width: 300px;
-  height: 200px;
-  background-color:green;
-  Justify-content:center;
-  align-items:center;
+.card {
+  width: 900px;
+  height: 500px;
+  display: flex;
+  margin: auto;
+  border-radius: 25px;
 }
 
-body{
-  background-color: red;
+body {
+  background-color: white;
 }
 
+.inside-box {
+  padding: 40px;
+  width: 350px;
+}
 
-.sedans{
+.sedans {
   background-color: hsl(31, 77%, 52%);
+  border-radius: 25px 0px 0px 25px;
+}
+
+.suvs {
+  background-color: hsl(184, 100%, 22%);
+  border-radius: 0px 0px 0px 0px;
+}
+
+.luxury {
+  background-color: hsl(179, 100%, 13%);
+
+  border-radius: 0px 25px 25px 0px;
+}
+
+.first-car {
+  width: 80px;
+}
+
+h1 {
+  color: white;
+  margin-bottom: 64px;
+}
+
+p {
+  color: white;
+}
+
+.learn-more {
+  margin-top: 90px;
+  padding: 15px 30px;
+  border-radius: 50px;
+  border-color: white;
+  background-color: transparent;
+  color: white;
+  cursor: pointer;
+  font-weight: 900;
+  border: solid white 3px;
 }
